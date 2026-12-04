@@ -1,0 +1,21 @@
+name: Report a silent failure
+description: A case where the numbers looked fine and the system was already wrong
+title: "[SF] "
+body:
+  - type: textarea
+    id: case
+    attributes:
+      label: What happened
+      description: The case in plain words. What stayed green, and what was already wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links, logs, or numbers a third party can recheck.
+  - type: textarea
+    id: check
+    attributes:
+      label: The check that would have caught it
+      description: One check, stated so it can be run.
