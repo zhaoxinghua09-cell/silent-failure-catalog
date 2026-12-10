@@ -28,6 +28,9 @@ Find your symptom in the left column. The right column is the entry that answers
 | The process is alive and doing nothing | [SF-014 · Zombie process looks alive](../failures/SF-014-zombie-process-looks-alive.md) |
 | The citation asserts a state that later flipped | [SF-015 · Stale reference: cited state rots](../failures/SF-015-stale-reference-rot.md) |
 | The value was never computed, and it was returned anyway | [SF-016 · Swallowed failure returned as the result](../failures/SF-016-swallowed-failure-returned.md) |
+| String "false" passes the gate | [SF-017 · Truthiness type confusion](../failures/SF-017-truthiness-type-confusion.md) |
+| Never checked, stored as clean | [SF-018 · Unchecked encoded as not revoked](../failures/SF-018-unchecked-encoded-as-not-revoked.md) |
+| Old status answer counted current | [SF-019 · Stale status counted as fresh](../failures/SF-019-stale-status-counted-as-fresh.md) |
 
 Nothing matches? That is a gap in this catalog, and a gap is worth reporting — see [`docs/take-the-challenge.md`](take-the-challenge.md) § Tier 1.
 

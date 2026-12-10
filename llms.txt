@@ -48,6 +48,9 @@ The check runs, but has no discriminating power.
 - [SF-003 — Swallowed exception](https://github.com/zhaoxinghua09-cell/silent-failure-catalog/blob/main/failures/SF-003-swallowed-exception.md): try/except added "for robustness" removes the failure signal
 - [SF-004 — Sentinel value on failure](https://github.com/zhaoxinghua09-cell/silent-failure-catalog/blob/main/failures/SF-004-sentinel-value.md): errors returned as 0.0 / "" / [] so a bug looks like a bad result
 - [SF-016 — Swallowed failure returned as the result](https://github.com/zhaoxinghua09-cell/silent-failure-catalog/blob/main/failures/SF-016-swallowed-failure-returned.md): the handler deletes the signal and the uncomputed value is the function's return value
+- [SF-017 — Truthiness type confusion](https://github.com/zhaoxinghua09-cell/silent-failure-catalog/blob/main/failures/SF-017-truthiness-type-confusion.md): string "false"/"fresh" passes a truthiness gate
+- [SF-018 — Unchecked encoded as not revoked](https://github.com/zhaoxinghua09-cell/silent-failure-catalog/blob/main/failures/SF-018-unchecked-encoded-as-not-revoked.md): never-checked status stored as revoked=false
+- [SF-019 — Stale status counted as fresh](https://github.com/zhaoxinghua09-cell/silent-failure-catalog/blob/main/failures/SF-019-stale-status-counted-as-fresh.md): status answer older than its window still counted current
 
 ## Family B · Uncounted Absence
 

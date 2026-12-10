@@ -10,7 +10,7 @@ Silent failures are what the LGD Three Laws （有籍·有证·有门禁 / regis
 
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Content: All Rights Reserved](https://img.shields.io/badge/content-All%20Rights%20Reserved-lightgrey.svg)](LICENSE-CONTENT)
-[![Entries](https://img.shields.io/badge/entries-15-14B8A6)](failures/)
+[![Entries](https://img.shields.io/badge/entries-19-14B8A6)](failures/)
 [![Zero dependency](https://img.shields.io/badge/deps-stdlib%20only-0B1F3A)](#quick-start)
 <!-- The gate runs in CI now, so the badge below can point at a run that exists.
      It was withheld until it did: a badge claiming a validation run that does not
@@ -104,7 +104,7 @@ python tools/gate-lint.py --selftest      # proves the linter itself works
 
 | Family | What it is | Entries |
 |---|---|---|
-| **A · Vacuous Verification** | The check runs, but has no discriminating power | [SF-001](failures/SF-001-zero-items-pass.md) · [SF-002](failures/SF-002-early-return-as-skip.md) · [SF-003](failures/SF-003-swallowed-exception.md) · [SF-004](failures/SF-004-sentinel-value.md) · [SF-016](failures/SF-016-swallowed-failure-returned.md) — swallowed failure returned as the result |
+| **A · Vacuous Verification** | The check runs, but has no discriminating power | [SF-001](failures/SF-001-zero-items-pass.md) · [SF-002](failures/SF-002-early-return-as-skip.md) · [SF-003](failures/SF-003-swallowed-exception.md) · [SF-004](failures/SF-004-sentinel-value.md) · [SF-016](failures/SF-016-swallowed-failure-returned.md) · [SF-017](failures/SF-017-truthiness-type-confusion.md) · [SF-018](failures/SF-018-unchecked-encoded-as-not-revoked.md) · [SF-019](failures/SF-019-stale-status-counted-as-fresh.md) — swallowed failure returned as the result; truthiness type confusion; unchecked encoded as not revoked; stale status counted as fresh |
 | **B · Uncounted Absence** | Something required is missing, and missing does not count as failure | [SF-005](failures/SF-005-neutral-marker-not-counted.md) · [SF-006](failures/SF-006-undeclared-not-checked.md) · [SF-007](failures/SF-007-empty-value-is-silent.md) |
 | **C · Wrong Evidence** | The signal used cannot prove the conclusion drawn from it | [SF-008](failures/SF-008-loading-artifact-as-evidence.md) · [SF-009](failures/SF-009-exposure-counted-as-usage.md) · [SF-010](failures/SF-010-local-green-not-remote-green.md) |
 | **D · Drifting Oracle** | The check itself degrades — exemption, substring match, mis-attribution | [SF-011](failures/SF-011-always-green-oracle.md) · [SF-012](failures/SF-012-misattributed-failure.md) |

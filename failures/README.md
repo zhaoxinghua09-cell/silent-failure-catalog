@@ -1,6 +1,6 @@
 # Catalog Index
 
-**16 entries** · **as of 2026-11-12** · Status legend: `stable` · `draft` · `deprecated`
+**19 entries** · **as of 2026-12-10** · Status legend: `stable` · `draft` · `deprecated`
 
 One file = one failure mode. Each entry is self-contained and safe to quote directly.
 
@@ -17,6 +17,9 @@ One file = one failure mode. Each entry is self-contained and safe to quote dire
 | [SF-003](SF-003-swallowed-exception.md) | Swallowed exception | `try/except: pass` deletes the failure signal | `stable` |
 | [SF-004](SF-004-sentinel-value.md) | Sentinel value on failure | A crash is indistinguishable from a bad result | `stable` |
 | [SF-016](SF-016-swallowed-failure-returned.md) | Swallowed failure returned as the result | The value was never computed, and it is returned anyway | `draft` |
+| [SF-017](SF-017-truthiness-type-confusion.md) | Truthiness type confusion passes the gate | String "false"/"fresh" passes as proof | `draft` |
+| [SF-018](SF-018-unchecked-encoded-as-not-revoked.md) | Unchecked status encoded as not revoked | Never checked reads as clean | `draft` |
+| [SF-019](SF-019-stale-status-counted-as-fresh.md) | Stale status counted as fresh | Old answer still counted current | `draft` |
 
 ## B · Uncounted Absence
 
